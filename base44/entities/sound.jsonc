@@ -1,0 +1,24 @@
+{
+  "name": "Sound",
+  "type": "object",
+  "properties": {
+    "key": {
+      "type": "string",
+      "description": "Unique identifier for the sound"
+    },
+    "name": {
+      "type": "string",
+      "description": "Display name of the sound"
+    },
+    "description": {
+      "type": "string",
+      "description": "Short description of the sound"
+    },
+    "premium": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether this sound requires a premium subscription"
+    }
+  },
+  "required": ["key", "name"]
+}
