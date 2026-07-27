@@ -1,41 +1,38 @@
-# Todo App
+# Harmonic
 
-A simple todo list app built with React and Base44 backend.
+An ambient sound app for focus, work, and relaxation — built on a Base44 backend.
+
+Play individual sound loops, or tap into one of seven curated Signature Mixes: hand-tuned combinations of two sounds layered together for different moods, from deep focus to high energy.
+
+Free users get a 20-second preview. Premium unlocks full-length playback, multiple simultaneous sounds, and saved custom mixes.
 
 ## Structure
 
-```
 base44/               # Backend configuration
 ├── config.jsonc      # Project settings
 └── entities/         # Data schemas
-    └── task.jsonc    # Task entity
+    ├── sound.jsonc    # Sound entity
+    ├── mix.jsonc      # Saved mix entity
+    └── task.jsonc      # Unused starter entity
 
 src/                  # Frontend code
-├── App.jsx           # Main todo app
+├── App.jsx           # Main app: sound player, mixes, auth
 ├── api/              # Base44 client
-├── components/ui/    # UI components
-└── lib/              # Utilities
-```
+└── components/ui/    # UI components
+
+## Backend features used
+
+- Full custom authentication: registration, email verification (OTP), login, logout
+- User-linked data: saved mixes filtered per logged-in user
+- Subscription-gated logic controlling playback length and features
 
 ## Development
 
-```bash
 npm install
 npm run dev
-```
-
-## Commands
-
-| Command | Description |
-|---------|-------------|
-| `npm run dev` | Start dev server |
-| `npm run build` | Build for production |
-| `npm run preview` | Preview production build |
 
 ## Base44 CLI
 
-```bash
-base44 login          # Authenticate
-base44 entities push  # Push entity schemas
-base44 deploy         # Deploy backend + hosting
-```
+base44 login
+base44 entities push
+base44 deploy
